@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Customer Shopping Behavior Analysis
 
 ## Project Overview
@@ -230,3 +231,7 @@ The findings highlight customer purchasing patterns, product category performanc
 **Project:** Customer Shopping Behavior Analysis  
 **Tools:** Python | MySQL | Power BI  
 **Focus:** Data Analytics | Business Intelligence | Data Visualization
+=======
+# Customer-Shopping-Behavior-Analysis
+An end to end data analytics project using Python, MySQL and Power BI to analyze customer shopping behavior and generate business insights
+>>>>>>> a300f9bf1ed7c05fb82ed847041ab994f4dd5698
